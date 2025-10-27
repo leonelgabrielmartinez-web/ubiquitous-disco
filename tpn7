@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Acerca de mí</title>
+  <style>
+    body { 
+      text-align:center; 
+      font-family:sans-serif; 
+      background:linear-gradient(135deg, #a8edea, #fed6e3); 
+      animation: fondo 6s infinite alternate;
+    }
+    @keyframes fondo {
+      from {background-position: left;}
+      to {background-position: right;}
+    }
+  </style>
+</head>
+<body>
+  <h1>Hola, soy Gabriel Martínez</h1>
+  <p>Estudiante apasionado por la programación y la tecnología.</p>
+  <form>
+    <input type="text" placeholder="Tu nombre"><br>
+    <input type="email" placeholder="Tu correo"><br>
+    <textarea placeholder="Mensaje"></textarea><br>
+    <button>Enviar</button>
+  </form>
+</body>
+</html>
